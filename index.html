@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="How Auto Care Me for Windows stores vehicle records, handles Microsoft Store subscriptions, and lets you manage your information.">
+  <title>Auto Care Me Privacy Statement | Blue Works Labs</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #fff;
+      --ink: #102d43;
+      --body: #2b4253;
+      --muted: #526879;
+      --link: #006c73;
+      --line: #d4e1e6;
+      --wash: #edf8f7;
+      --code: #f1f5f7;
+      --accent: #00848b;
+    }
+    * { box-sizing: border-box }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--body);
+      font: 1.0625rem/1.65 system-ui, "Segoe UI", sans-serif;
+      overflow-wrap: anywhere;
+    }
+    a { color: var(--link); text-underline-offset: .18em }
+    a:hover { text-decoration-thickness: 2px }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px }
+    .wrap { max-width: 68rem; width: calc(100% - 4rem); margin-inline: auto }
+    .brand, footer .wrap { display: flex; align-items: center; gap: .8rem; padding-block: 1.25rem }
+    header { border-bottom: 1px solid var(--line) }
+    .brand b { display: block; font-size: 1.125rem; color: var(--ink); letter-spacing: -.025em; line-height: 1.3 }
+    .brand span { display: block; font-size: .875rem; color: var(--muted) }
+    .brand img { width: 3rem; height: 3rem }
+    .brand a, footer a { margin-left: auto; font-size: .9375rem; font-weight: 600 }
+    main { display: grid; grid-template-columns: minmax(12rem, 1fr) minmax(0, 43rem); gap: 5rem; padding: 3.25rem 0 4rem }
+    nav { align-self: start; position: sticky; top: 2rem; font-size: .9375rem; line-height: 1.45 }
+    nav b { color: var(--muted); font-size: .75rem; text-transform: uppercase; letter-spacing: .13em }
+    nav div { display: grid; gap: .9rem; border-left: 1px solid var(--line); padding: .25rem 0 .25rem 1.1rem; margin-top: 1rem }
+    nav a { text-decoration: none; font-weight: 550 }
+    nav a:hover { text-decoration: underline }
+    h1, h2, strong { color: var(--ink) }
+    h1, h2 { margin: 0; line-height: 1.2; text-wrap: balance; scroll-margin-top: 1.5rem }
+    h1 { font-size: clamp(2rem,4.1vw,3.1rem); letter-spacing: -.045em }
+    h2 { font-size: 1.5rem; letter-spacing: -.025em }
+    p, ul { margin: .9rem 0 0 }
+    ul { padding-left: 1.35em }
+    li + li { margin-top: .65rem }
+    li::marker { color: var(--accent) }
+    .date { font-size: .9375rem; color: var(--muted); margin: .75rem 0 1.25rem }
+    .notice { background: var(--wash); border-left: 4px solid var(--accent); padding: 1.15rem 1.35rem; margin-top: 1.5rem }
+    .notice strong { display: block; margin-bottom: .25rem }
+    section { margin-top: 2.2rem }
+    section + section { border-top: 1px solid var(--line); padding-top: 2rem }
+    code { font: .92em/1.5 ui-monospace, Consolas, monospace; background: var(--code); padding: .08em .25em; border-radius: .2em }
+    footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem }
+    @media (max-width: 56rem), (max-height: 30rem) {
+      .wrap { width: calc(100% - 2.5rem); max-width: 43rem }
+      main { display: block; padding-block: 2rem 3rem }
+      nav { display: none }
+      .notice { padding: 1rem }
+    }
+    @media (max-width: 24rem) { .brand a { display: none } }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0e1b25; --ink: #f0f8fb; --body: #d0dee8; --muted: #afc4d2; --link: #74dedb; --line: #324b5b; --wash: #13373e; --code: #213441; --accent: #48c5c3 }
+    }
+    @media print {
+      :root { color-scheme: light; --ink: #000; --body: #111; --bg: white; --muted: #333; --link: #154351; --code: #fff; --wash: #fff; --line: #999 }
+      body { font-size: 10.5pt; line-height: 1.42 }
+      .wrap { width: 100%; max-width: none }
+      main { display: block; padding: 1em 0 }
+      nav, .brand a, footer { display: none }
+      .brand { padding: 0 0 .5em }
+      h1 { font-size: 19pt }
+      h2 { font-size: 14pt; break-after: avoid }
+      p, li { break-inside: avoid }
+      section, .notice, .date, p, ul { margin-top: .65em }
+      section + section, .notice { padding-block: .7em }
+    }
+  </style>
+</head>
+<body id="top">
+  <header>
+    <div class="wrap brand">
+      <img alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAABS2SURBVHhe7Vl3eFVVtt/n3JuEJiFIS2gpN703QurNvTcNSAIijDRlBGzzbMEZ5T1mnG+cz1HRZxl1QFFBLIgCticivLFhHSlC6L1IRwdEECTr3Pettfc+Z5+TmwTH995f7O9b39nt7L1+v1X2PvcydqlcKpfKzynBYFAbOqapZ0bD1L5cbu2bdcWNfVB4/Q56SimSz3GWqOPO+diW78g1rbrcT32H61F1/f2RTl3/V0tcYPKI6NJfLeg1ZPTmqPyGE1H59Sd75NefiipsOBlVUH8ysqD+ZFRBAz1ReuQ3niIpwGeDKTSO78knvl/YeDKSxhpOYR3ficxvPMXX4/34Xve8eqzjeycjsZ5ff6p73ohTkXkjcO7R3kNGrY0pGfN4gm9SiVP/f7kk+Cf4+hRf+WVkwchgl5wRwU6ZNcGIjGohar06GBFyDJ9cwtOrg+HpVdacdC6yH5/Yz+vKPHUtMce+hpifWRPsmlsf7FHQGOxXPOaNlGFXJznx/KwyoGzMnVGFI4Ods4YFI9ICRqeMKuicUQ2dQkl6FeA4PaWIsYj0KoigObyu9uM8GlfeiRDz+JML30N53zYf5wYgIi1AdSQDjXV5YePJ2IpxjU5cF1X6FY3+fff8RmKZbxawgUJlnEBJmTSVBOyrMRU3QSptG0ATpFMskvgafB9JhnNtc/2MmmCP/AYjpuzKeie+dkt0yZUjI/NHcreSwCUJisVNa5DUmNYzx4VFVCtboLnVJGCVUPKWjBprHoKVgCUpZl9ogiwia4KReSNOJwaujXfiDFniq8ZGRuaMOMzjTSyqbC6Byk14n+IBbVhNrmEpKcA6+lWP4O+ha1v9NglJgqxbenTOGh7smd+wzIk1ZOmRM+Lfu2TXY8yLDbgVTWtK8KigsJLqhnYllLpUltaVoLiEyz7bGuo7ylpKPdxcL8RcaSium9E1Z3gwqnBUsROvrXi9XnfXzNptEZm13PpCMdNSitKmgk5rtwXE+VRAcwJCrEVjfJw/rTWsfgeh5hzVUwLQKbMueFlm3RwnZlvpkTMiuzOBrw7aAJvKKm6nkiGUMxVMq4KwVD/oyZWgJXqBxZcBiysFFlsCbHAJsEHFwAYOBTagCNjAImCDhvI+HI8rA5ZQAVqSF1zJPlonPJUDtBPBwZtE0BzFG2xhgrrXBLtkVG9if/yj7sRtlq4ZNRM7ZQ0LqkxLAiwrKQTYhM8hsNGF9ETP6VVYD4MrxkBK7STIa5wCxWNuBO+EW6D6miaoufYOqJ7cBJUTb4GSsTdC/sipkFo7CQZXjKX3OqfL9QqIHNojVRGhk/QElRCnbmjUTmlVp7pmVfdx4jZLeIqvKSKzjqxvW0RYwE6Ayjivs/6FkOQfBw89s9BY9dV6Y/vufcaRYyeM0z+cMX766YIhCggJWS5cuEDzjx7/Fnbs2Q+frW2Gv85/DdJqJgKLKbAToIhJBBEjDaLoiydaqv98RGJZ26dBeLL/DiRAZdPmVopYsRfAiwew/kOgYdqdcPL7005MIUtLSwuBRQFocQ63KkhK/dTfAYvOt4CmBiBM9QTqw5DhYSPJEOPB8BTfTxEeX4ITt1mIgIy6oHSv8DQeQyqzFjGWYFx7fFfBmbM/krLb9x6AJ+a9CjNmzTGmzngARt80k1y+dOxNUHDFdZA94teQVjsJUmomQmrNRMgYPhlyKTxuAP+k22DUDTPg2rvugxmzZsPf5r9m7D90hNb956nTRr8hDaDFlTpCQeQgqXeIfk6A/6eIBK/Hidss4SmB6RGZPAdYi9hjyyapAXCn+ID1y4c3Vn5MSq7fssOIzKgC1jMLWJ88YP0KgMUUioSHyW4osMHFPBnSU9QpMRaRJ1EOwff65AKLTIdBJVfAkWPf0vqPL1hssN45ZnJsV1QyUgMXRUCTnQC/8ACVEItpsn5MISUz6aqBq28nxdE1w1KkO/pJYWqLPqyHpfggLLmSP1MCBu8T88i9+RwWlQE33/Mo7XHu/E+QVDWeiGwFmITrR6GhPMPTqjkB7YaA8AAzziWLoo7W1pN8wBL5EeVKrgRXfCms3biNwC/78HNKVDiPCDBB2EUlxCah+lL8oHsqICKxArbt3k/7LHx7JZHM9akEzVNBxy3qJIng61mEIAFhHRKQ5GsKT68NmqwJi+MmLGYIbdI1qxYic4fz871nFkyZcT9ZBgCMvJHTyNUJiEKAtIRlWamgBIkeIEmwlHen+EmwjW4/oekec6/CUdcB65UNrsQK6J4zjI5cukdEF4h9FK/lOIJhyR0lwZTK6eEyCQpxJ1ZCt4xqePi5RbBu03bYte8b4+CR48YbK1cZvbJqYM+BQ2SVBUvfNbhVLPAmWAnKJvySE5aikGGbb73DLe0FfXAxrG7eSvu9tuwDIzp3GKxp3mp8c/iosWPPfuOzNc3Grfc8BlpsKbhNb5BEIAEdeUBK5XR+CvC4R0VY33y4c9acVuf296d/MJ5f+i71nz17zkjwXUWJzLKkA5SDAFTQFHVMgFetL8lgffNg2JTf0f5nfzxnPLfkXadaVCrH3yI80e4BF5ED0ANqTQIwVjGTz1n4lkkAtLSQnD9/3rzP/P6RZ4CFxfMbG2Zvknwu2Ef9+UQmiRzvi6eEmEdjoi3r5twCXsdToXMSLHn3A9q3Rd4jWlowLkwCJjT9mdZB0jgONCYRcD4iMdDORSipcnpEOhKAVuOuow0ugYLGabB9936KPc4C8E3FhWbJ8g+N5xa+CfOXLIN5i98x5i9ehkLt+dTmMu81LjRGYvXz+jJzXM4lWfyO8fySZYDyzAtLjPc/Wy0uT0AkyIJG+e9PvzIuzxkGusdrCykKAfSAjgjAJChjl5/91cBiS6FrRjWk114NJSOnwt8/XU1MtLRcsCnw/1lwXzQCXrHvmjUbhgyfDB7/OGAJ5cDiy0X+qTLDhxMQ6CAE6BSoo1OAv2gxyDxeYF1TYMLtf6IbH3qDJAC9wCbYJ0W2Q81xvu+cp65jW9OqY8HvDrpA9csHPdFryyVWbhEe0DEBtciUQgDFD8UhXnJUC4RSyKZ4q34HyLbeaW+cQLfKycbrKz42XAOKwJWEFys7AeEcx0WcAso9QCUA46lbqp+OwFDFqSCXEFZ0ttU+lSznmBA10X2xttl4eO5C4+a7/xNunPkg3PvkfOg3dBToCRWW7uYRS16MBJz/2QRgBsUMfNPdD5u7f7qmGRa8+l/G+s3bxWlgFW7lUOA7ANnKW+yeIMvr731kDB01DVjvXGBhHmBdkik0WackcA0sBrd55KokcA9wIwHtfg6LJKi+iOc0GzAUVnzyD1Lg0zXNBn249MoFl6cCkgPjYcqd98Hid96nrzUsmKFbgWlPCKgCWAEuwWP7hpkPAuuRAaxbKmiBq0C/+37Q5i8A7ZVF9NQn/Ru4B+MlCO8ZXCwvECHQ3ingJgLqFAL8oHm89KPCzr0HSJEH5rwELCqLxum7YHCp+dUXU9gID85dCKisPCZ/WQHz6B1325+AhXtASw+A/tSzoO3aCNqR3aAd3AHs2wPA9m0F/Yqp4B5UIi5YggQyoiTAdz4iqTzOidssREAaeoA8PgLAErzQPbsODhw6Soq8sfITg/XIBBZTBCyunP9+l4i//VUC618ELDID/vH1JpqLd4cXFy8zXnh9ufHiG+9Z8vpy3sf7QYhZf2Hpcljy7ofG96fP0Dqznn6ZXFzPqgHt7yuAHdsD2vZm0LasB23/NmAbVoNeNQ5cfQvog8idJAhIqlRumoFgWFKHBPiawogAKwQQYI+cOjh05Bgpg9a9/6mXjCENU2Fg6ZUQmTMMIlL94EICBpdAWs0kOHT0OM31TbyNFDdvdX3ljQ7bea2f8qaI7W6p8NGX6+Cfp05DF3Ej1V5+BRhafcvXoG1dD9rercCaBfg++Ry8lIQKcOE3AV6IBAFuJKCjECAChOuEJeOPkuUQlTsMDh3hoNRMjN8DBw8fg2279kHz1l3QvHmH8cOZs+b43Y89R0BwDfq1Vz5NKeXPWNGOFe3oQojMroUzZ87CQ3MXUrLTx98EDN0dgaPs2gRs3Zeg10zg4JMqhfjAHVdG+Ul78SVwVY8HNxKR4g+6k33nWPseYCVBdzIXJwEyQalEOAslLgDjxHcnjcKR0+CytAB5UWR2HfTIGUaCdQTJn3UQKca7Z9ZAz+RKeGLBYtwAKsbdDKxLKmhz5wE7tJOD37Ye2IHtoL36Krh654ELfwsQBLg9FUSI9thsYOePg37XPeDum48hITygg1MAPYCD50kECUCFTQLUI875dAiWCy0tcPDQUQNDiMtxs34wRB9+2h478R29++OP54zY0tH0ZaeteI9cHsETCXu2gPbx++AaXMoFCUAieuWCfsfdwA7v4oTNeRbc0YVEAOWAdkMgsfIOSQD3AkGA6gHmsaWClvXWRPyS8v3pHyBmSCMPjQ/fB23vFisEtjWDtm8raA89BjqGwOU5oHdLA23s9aDt2wZsx0Zg3+wAbd4L4IoZonhAewSQB1jHIA+BCkp0Bw+LJEgESKs7z3tHW57vTmJCfQM41hEFEip/Bax3HmiLlwLDjC9CQNu2gUjAvKC9+DJo98wC7S8PA1v7JWi7NwPb8jWww7tBf+RJcNlCoF0CfE1hqTV4YxLnpyAguw6+kQRIUE7FnQDV8TZDRel3fOBguffJBRA+cCjoUdmgPf8SaBj3KgFU30D5AMGyQ7uA7dzIj8et6ykM9Cm3myFABCRVt5cE8RhEAvAXmSoRAvibGxLA7wGhrrP/F2X6vY8D654OGlr//keA7d0iQKPluZjegGDN0MDnBgoP9slH4Er105HopmOwsv0kyAmoC5L1xWUIc0D3rFrzImQRwN0Xb2offLbGeHrBEnjmlbcMlLn4XPQWby96m9pzF76JfTQu+mmcxl550+yft/gd+vGTwPcrAP2vs0E7ugeYYnHT+mhpSQbdDYTs3MStf82t4O6H1sfLEBLgP886DAHzFLCOwcuyauCA+HdGdWN53cV/fPCairEaWnKFOPvVMSH4s1fPLNAHDAXt6WeBHd1N1mWb14kLkAAvyVCfW9aTp+BlSZ/5F3D1KxC3QbwIVXEC2r0HeGQOQA/gBOC3AJ6tO/bwbwH5m6B61y9BAqIL6TboSvKDK9nPn0k+fjGxtWXdGrf6feDCmI8tA+2Fl0BD8JjMUARosjRm+D2bge3fChoed5gID+8C7fBOYJ+vAn1KE7j6FYILXV9ei8VNkHUUAu5U4QHmZchP4G6c+RBcsLKzWb5ct9nohr8dxldwsAjCAZgIEH3yfsHbylx8DhhKv+hoS5aCdoy7PUOrEgnC6js38nwwtQm0K68D7b5HQHviKdAeeBT0X98GelqAgydjSAMQnqA7sUMC1IuQRQCCwk/i9LrJMGLandBw3V3QeP0MqJk8Hbpl1gIbXEYAaD6CpE3lFxlfg4NU6hK0lP5FoKf6QXv7bYMd2cXdXhBgJrkdzRTb2q0zQe+RDa6+haD3zge9TwG4eudz4PHlDq+SpF9MDvBIDzBfEgRwa7EBxeJnavzzshBY9BA6JSQoAp8ccHgCtq31LPABC3zMENCza0FbuYLf4DatE0kNrc/BExlH94D254dAvzyX3JusjLc/egqRwBWPE8b5mQQIMBYZos8Eau+3baiCxGei3SKW9X1kNb2wHrSPP+BxTC4vQItjjepHdoE2ey7ofQtAjxNWpnVFKLVaWwIX4/we0NHHkEWAXEwlwmrbyWm1eVLAMMHbRFXYBzqCL70CtC9WATuxH7RvtpObW8cdZna80e0CtuhV0AcWg073fhWwQq6pi4h9oS/V0QMwB7RPgJUDOFi+iB24aNvCwyHOWLeBF3UEUzwStNWfAzu+D7QVy0Fb+AoHjj92yKx/aCewFctBT6wEfUCx+ckbkgBZR88Q4SC9EwlwdZgEEytvRQ8gAIo7SxblRiYpbRGgCpEp4h3bqJzHC3r/Iv4Dxw9HgC1cBBoSclkGaLf/ge78BB6vuJ+vAg3/6Ykpop/gkAjb+jIMCLQMC0GAGCM9U6qCriT/WebxDnDiNovL4x3rxnuAE7CMKTPmLLEltjYFCeDJkRSLLQM9bzhoG1aD9t0B0Jr+AHqnFNB75YFWMor/2CF+6tLKR4Pet9BuZUqgAXAlirYKXiVB0Z8ISPQdYtH5XZy4rZLg9bgTfS0udBd5gQgV5yhSCSnYF4IgU2nVNQUBbP1X/EdNdH9MhHGloMmr746NoI24hkiR7+smOLGura2ADkVAam1Q91SudEJuVXRP5VfoBfSiIrJtI0BtO5VraxwFQyC6iL7V2Yl9wPDzdcNXoH2+CtjBncD2bQNt/G/ouOMub4Hha6nrtrO30scJqPiNE2+roseWXU1hkBwwzJfNpKhsTNKG+zvBC9ETUYQ1B5WAnl0H2rJloB3fC9qxvcBOHuTgr/st6D1z6R+pVjEv1jHbKrFqvzqeUh10eSq/Y4PKopx4QxVd91SsdqdwL1BBtpn5Q24cok/0Iwk8qw8FPcEL2s3/Qb/5aY/+DbS6Sfys9+AFx25ZItAkslKsI0LD5iGOdmpdUI8ra3ICbbsklKa7Ev1niTlVeTodRFanvrbqqhuGIgMTmCAhrpyusiS98kGPwe8BDs42X9ZNAoV4UKyM30rQ9RMqMPY1J8x2iyuurN6FCdFJglQouco64hQlbe4pSEGr2a3JM3grILIugNIcXFOInQBH/DsJSPQbrpSaoO7xrrlY129VXHGl1brHdwhZ5CeDkwRpZbG50+oShFTU9j4X7taCKDlX2cN0edP17eTYQRMRhiu5KuhKrg5q8eVvsUGZ/xp4swzMjXElVDznSvSeQ0ZJkquDchPyENnGumynIGnVQT1JzMN6clVQpzGxBs0Xa6K11Hkp+ORirYfzZFvdW1knqSqox3t36rFl1zuh/LLSvyhRjy3/rR5XvlRPqPhCjy9fp8VXrNHjvWvQzfQE71o9oWKdFl++VifxrtHivbK+Vo+vWINj/B2so+A73rX0PvZjPd67VqO1vGs1j1hDtOUeJLQmvkd9q/X48ve1hIrZrvjS0WzAgM5O9S+VS+VSCVn+B2ce6p3V7XDCAAAAAElFTkSuQmCC" width="48" height="48">
+      <div><b>Auto Care Me</b><span>Blue Works Labs</span></div>
+      <a href="#contact">Contact us</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <nav aria-label="Statement sections">
+      <b>On this page</b>
+      <div>
+          <a href="#records">What the app saves</a>
+          <a href="#storage">Storage and security</a>
+          <a href="#sharing">Who receives information</a>
+          <a href="#your-choices">Your choices and data retention</a>
+          <a href="#contact">Privacy questions</a>
+      </div>
+    </nav>
+    <article>
+      <h1>Auto Care Me Privacy Statement</h1>
+      <p class="date"><time datetime="2026-12-13">Last updated December 13, 2026</time></p>
+      <p>This statement covers the Community and Professional editions of Auto Care Me for Windows.</p>
+      <p class="notice"><strong>Your garage is shared on this PC.</strong> Auto Care Me stores your records locally. All local Windows users on the computer can read, change, or delete the shared garage files, including photos and local upgrade backups. Community Edition’s one-vehicle limit does not protect those files from other users.</p>
+      <section aria-labelledby="records">
+        <h2 id="records">What the app saves</h2>
+        <p>Auto Care Me uses the following information, when you provide it, to organize your garage, track service, calculate costs, and show reminders.</p>
+        <ul>
+          <li><strong>Vehicles</strong> — Make, model, year, color, nickname, vehicle identification number (VIN), license plate, mileage, and specifications.</li>
+          <li><strong>Work and costs</strong> — Maintenance, repairs, schedules, reminders, parts inventory, purchases, labor charges, and notes.</li>
+          <li><strong>Contacts and documents</strong> — Shop or specialist names, addresses, phone numbers, email addresses, receipts, photos, file paths, and web links.</li>
+        </ul>
+        <p>The app copies custom images and local attachments marked as photos. Copies can retain details embedded in the original, such as the date or location of a photo. For other attachments, it stores the file path or web link.</p>
+      </section>
+      <section aria-labelledby="storage">
+        <h2 id="storage">Storage and security</h2>
+        <p>The default shared folder is <code>C:\ProgramData\Blue Works Labs\Auto Care Me</code>. It contains the SQLite database <code>AutoCareMe.db</code>, the <code>Images</code> folder, appearance settings, and any local upgrade backups.</p>
+        <p>Your Windows profile stores your column layouts, sidebar choices, and last report filters, including the selected vehicle ID and dates.</p>
+        <p>Auto Care Me relies on Windows file permissions. It does not encrypt the database, images, CSV exports, or ZIP backups. Use a computer you trust and keep copies in a protected location. Avoid saving payment card numbers or other sensitive details in notes or receipts.</p>
+      </section>
+      <section aria-labelledby="sharing">
+        <h2 id="sharing">Who receives information</h2>
+        <p><strong>Blue Works Labs.</strong> Auto Care Me does not upload your garage records or photos to Blue Works Labs. We do not sell your garage data. The app has no advertising or analytics trackers and requires no Blue Works Labs account.</p>
+        <p><strong>Microsoft Store.</strong> The Store version checks your Professional subscription status and expiration with Microsoft. Microsoft handles account sign-in, payments, and renewals. The app does not send garage records or photos for license checks. Microsoft may provide Blue Works Labs with <a href="https://learn.microsoft.com/en-us/windows/apps/publish/analyze-app-performance/msix">Store reports</a> about installs, purchases, usage, and app reliability. See the <a href="https://www.microsoft.com/en-us/privacy/privacystatement">Microsoft Privacy Statement</a>.</p>
+        <p><strong>Files and links you open or share.</strong> Opening a link or document uses your browser or another app. Its provider may receive information about the request. Saving files in a shared or synced folder may make them available to other people or a cloud provider.</p>
+        <p><strong>This privacy page.</strong> When you visit this page on GitHub Pages, GitHub <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">logs your IP address for security</a>. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.</p>
+      </section>
+      <section aria-labelledby="your-choices">
+        <h2 id="your-choices">Your choices and data retention</h2>
+        <p>You can view your records in the app and edit, delete, or export them where those options are available. Records remain on the computer until removed. If Professional expires, additional vehicles become read-only and their history stays in the garage.</p>
+        <p>Deleting a record or replacing a photo can leave a copy in the Images folder. Later backups can include those files. Review original documents, exports, backups, and synced copies separately. Before removing shared files, check whether another record or Windows user still needs them.</p>
+        <p>Blue Works Labs has no remote copy of your garage. We cannot retrieve or erase files on your computer for you.</p>
+      </section>
+      <section aria-labelledby="contact">
+        <h2 id="contact">Privacy questions</h2>
+        <p>Email Blue Works Labs at <a href="mailto:blueworkstech@outlook.com">blueworkstech@outlook.com</a> with privacy questions or to request a copy, correction, or deletion of your support correspondence.</p>
+        <p>If you contact us, we receive your email address, message, and attachments through our email provider. We use them to respond. Please leave out vehicle identifiers, private receipts, photos, and database files.</p>
+        <p>We will update this statement and the date above when our data practices change.</p>
+      </section>
+    </article>
+  </main>
+  <footer><div class="wrap"><span>Blue Works Labs</span><a href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>
